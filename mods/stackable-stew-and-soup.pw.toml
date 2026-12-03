@@ -1,0 +1,13 @@
+name = "Stackable Stew and Soup"
+filename = "stackable_stew_and_soup-fabric-26.1.2-2.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zqFS0wQJ/versions/1JfWl3vy/stackable_stew_and_soup-fabric-26.1.2-2.1.0.jar"
+hash-format = "sha512"
+hash = "bbf3ff184a0c40a6def2ae28b1ef9dfad047d205c0419675340a1a7afcfe3b6cdb859eecfeb78b84f6fbd6a22923a165154ffc4b22f1399c0464d5c065eb5a88"
+
+[update]
+[update.modrinth]
+mod-id = "zqFS0wQJ"
+version = "1JfWl3vy"

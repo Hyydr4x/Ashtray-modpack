@@ -1,0 +1,13 @@
+name = "Connectivity"
+filename = "connectivity-fabric-26.1-7.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "061d4cfd26a6ef0082e5e3821b06ddeee3f1633b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9011121
+project-id = 470193

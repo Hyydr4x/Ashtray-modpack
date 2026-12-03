@@ -1,0 +1,13 @@
+name = "Night Lib"
+filename = "NightLib-Fabric-26.1.2-1.3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cXKiLnU2/versions/OxcsJAMX/NightLib-Fabric-26.1.2-1.3.0.jar"
+hash-format = "sha512"
+hash = "a855893dcc3a7f75912f1907d3510c66902a7b7a078b364cbad9a5bfa2688fd3fe206184b99234fd73f32645c801edaf80f68ade82277fa70af78b32c4f287db"
+
+[update]
+[update.modrinth]
+mod-id = "cXKiLnU2"
+version = "OxcsJAMX"

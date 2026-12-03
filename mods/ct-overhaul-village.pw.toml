@@ -1,0 +1,13 @@
+name = "ChoiceTheorem's Overhauled Village"
+filename = "[fabric]ctov-26-4.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fgmhI8kH/versions/7vbDDSTx/%5Bfabric%5Dctov-26-4.0.0.jar"
+hash-format = "sha512"
+hash = "d96bf97cadd2167934dbaa4fcb698d0accedd9c18c9492ea16af794827d4e0b9d8769ffb05f08f20d92f794cfa0cf782e9c3be19ca1c2cbbf6d3c21e00f6513c"
+
+[update]
+[update.modrinth]
+mod-id = "fgmhI8kH"
+version = "7vbDDSTx"

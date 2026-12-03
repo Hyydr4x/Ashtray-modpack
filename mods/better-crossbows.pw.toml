@@ -1,0 +1,13 @@
+name = "Better Crossbows"
+filename = "Better_Crossbows-Fabric-26.1.2-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3dbbddcc4d944c2e31049f2a178e29a84095fd62"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9173000
+project-id = 1402632

@@ -1,0 +1,13 @@
+name = "Elemental Maces"
+filename = "elementalmaces-fabric-mc26.1.2-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZRT4oxpT/versions/Uqmdv1WV/elementalmaces-fabric-mc26.1.2-1.0.0.jar"
+hash-format = "sha512"
+hash = "53ccc9cb47f00d0eee936c9a4c6aadc17604e7a773620635e86054823b99ba1422771e7cbcc54dafcc38f5cdf45995b93e27bc94389a0c632e7edd584cb11698"
+
+[update]
+[update.modrinth]
+mod-id = "ZRT4oxpT"
+version = "Uqmdv1WV"

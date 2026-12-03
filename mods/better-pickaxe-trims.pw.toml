@@ -1,0 +1,13 @@
+name = "Better Pickaxe Trims"
+filename = "Better_Pickaxe_Trims-Fabric-26.1.2-3.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b2356f603503e3f69e0673d05b89194bd347be1a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9172951
+project-id = 1130125

@@ -1,0 +1,13 @@
+name = "Backpacked"
+filename = "backpacked-fabric-26.1.2-3.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a3868118d7e14307a18b2a0d5fac61f8c92d0b3d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7943165
+project-id = 352835

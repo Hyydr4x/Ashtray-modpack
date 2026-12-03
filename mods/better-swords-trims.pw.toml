@@ -1,0 +1,13 @@
+name = "Better Swords Trims"
+filename = "Better-Sword-Trims-Fabric-26.1.2-3.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d621fee01310ab6ae419368f4035039403444403"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9172847
+project-id = 1387379

@@ -1,0 +1,13 @@
+name = "Simple Villager Follow"
+filename = "simple_villager_follow-26.1.2-Fabric-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TLfqKtxl/versions/68fCp7ce/simple_villager_follow-26.1.2-Fabric-1.0.0.jar"
+hash-format = "sha512"
+hash = "939680cd41d89f44d7b4544c731c05e45a473ff6174588e14f1c9f2658d760e0602d7c471be31f7f70fd56bdcd842e56411ff23c6ea1045ef84fe4fa1de803f2"
+
+[update]
+[update.modrinth]
+mod-id = "TLfqKtxl"
+version = "68fCp7ce"

@@ -1,0 +1,13 @@
+name = "MineTurismo : Car & Vehicle Mod"
+filename = "mineturismo-1.0.0-26.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b2685163943e9e8965edb77f408c38ac95856a86"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9590572
+project-id = 1771537

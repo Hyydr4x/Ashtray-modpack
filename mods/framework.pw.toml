@@ -1,0 +1,13 @@
+name = "Framework"
+filename = "framework-fabric-26.1.2-0.13.23.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "039034e4e9e6780469849470ae36e66a836271b8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7964503
+project-id = 549225

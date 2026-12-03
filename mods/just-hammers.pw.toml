@@ -1,0 +1,13 @@
+name = "Just Hammers"
+filename = "just-hammers-fabric-26.1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/edU0NbZZ/versions/bBbvlfy6/just-hammers-fabric-26.1.2.1.jar"
+hash-format = "sha512"
+hash = "dc5a99a8d45874951e67fbd747218a9335b6efbe6d86c18a8a0901120dd2e603673239e4b7ed32d358c803a2d3e7b7eff5894991ad8f7a528a36de2b639b95fa"
+
+[update]
+[update.modrinth]
+mod-id = "edU0NbZZ"
+version = "bBbvlfy6"

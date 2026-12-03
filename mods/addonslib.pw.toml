@@ -1,0 +1,13 @@
+name = "AddonsLib"
+filename = "addonslib-fabric-26.1.2-1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cl5ec0Qm/versions/EO81I3ay/addonslib-fabric-26.1.2-1.1.jar"
+hash-format = "sha512"
+hash = "f07beb38611d01a3f3ce8ec9d53f9c888eecf62fbf0129d5539f5c2de641c3db8d7e7b5dafc0f41857bc47bd7a96b21426277a6b265a47d9d0c32ebc87c7549b"
+
+[update]
+[update.modrinth]
+mod-id = "cl5ec0Qm"
+version = "EO81I3ay"

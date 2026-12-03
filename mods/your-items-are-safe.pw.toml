@@ -1,0 +1,13 @@
+name = "Your Items Are Safe"
+filename = "youritemsaresafe-26.1.2-5.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lL35xmSR/versions/jDuHNafQ/youritemsaresafe-26.1.2-5.1.jar"
+hash-format = "sha512"
+hash = "590718e9f9e8579900b24eb0dc41a2008b3022ed19b03deb541b3aebc681fa9139a1be1d8eb1d92140919d13d256a15c167d9e8a03f5666678894781b6eda766"
+
+[update]
+[update.modrinth]
+mod-id = "lL35xmSR"
+version = "jDuHNafQ"

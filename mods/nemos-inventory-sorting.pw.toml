@@ -1,0 +1,13 @@
+name = "Nemo's Inventory Sorting"
+filename = "nemos-inventory-sorting-Fabric-26.1.2-1.18.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/JHgf35QL/versions/RTIABN0x/nemos-inventory-sorting-Fabric-26.1.2-1.18.jar"
+hash-format = "sha512"
+hash = "e897f36f82f34dfc85f5ac1b1c38dfca7d26465f144746ea8938264de0cd17bcf0fbeb3a083476e7e8c076452b22fcd018248429138c86cbd6f476b6926526ac"
+
+[update]
+[update.modrinth]
+mod-id = "JHgf35QL"
+version = "RTIABN0x"

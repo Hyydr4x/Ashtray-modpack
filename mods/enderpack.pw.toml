@@ -1,0 +1,13 @@
+name = "EnderPack"
+filename = "ender_pack-fabric-26.1.2-2.3.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HaS8KaHF/versions/1lwS8BPj/ender_pack-fabric-26.1.2-2.3.1.jar"
+hash-format = "sha512"
+hash = "6f1ef90c84d68f44bacecc22dbcb5c3f8f3f0c4ab92ec714a890777e83f6556f2e0e131ea73847a5df71c6a72829866ae2cc8763262e6928076396c249009a91"
+
+[update]
+[update.modrinth]
+mod-id = "HaS8KaHF"
+version = "1lwS8BPj"

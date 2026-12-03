@@ -1,0 +1,13 @@
+name = "Auto Feed Animals"
+filename = "AutoFeedAnimals-Fabric-26.1.2-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qQAETE6z/versions/rU3G0dHX/AutoFeedAnimals-Fabric-26.1.2-1.0.0.jar"
+hash-format = "sha512"
+hash = "bbf47db23a7b0fd4de4cdb903f11a56433666566a3089d5f9544feea51658cebd35464fcff8d380bd6c9de0ec935fa86ec9ab43c7d413f0ad58166eadb43190e"
+
+[update]
+[update.modrinth]
+mod-id = "qQAETE6z"
+version = "rU3G0dHX"

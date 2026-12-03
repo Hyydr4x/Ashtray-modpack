@@ -1,0 +1,13 @@
+name = "Plain Cars Pack"
+filename = "plaincars-1.5.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/F0X74VO2/versions/tgwjWQVr/plaincars-1.5.1-fabric.jar"
+hash-format = "sha512"
+hash = "e19b082657a9f89f5da64d2172aa2fca6cde43f4b43756e17a8fb6a2128859d7768b4fad3bb9037a87e4498f0b5e45880ff1c8f28755ab09c92be2d92effd402"
+
+[update]
+[update.modrinth]
+mod-id = "F0X74VO2"
+version = "tgwjWQVr"

@@ -1,0 +1,13 @@
+name = "Ashtray's MC Server"
+author = "Ashtray's server"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "998772ce5a1ddee6115a8249c619c3a2e6edbac5d0ad2c53698fdf3ededf6810"
+
+[versions]
+fabric = "0.19.5"
+minecraft = "26.1.2"

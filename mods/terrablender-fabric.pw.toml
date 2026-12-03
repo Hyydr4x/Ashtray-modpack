@@ -1,0 +1,13 @@
+name = "TerraBlender (Fabric)"
+filename = "TerraBlender-fabric-26.1.2-26.1.2.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "aff153643fd4b18e842e64429e20bcc459e9aab9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8384530
+project-id = 565956

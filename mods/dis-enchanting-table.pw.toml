@@ -1,0 +1,13 @@
+name = "Dis-Enchanting Table"
+filename = "disenchanting_table-fabric-26.1.2-6.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9BgYgXE4/versions/IeNxEiok/disenchanting_table-fabric-26.1.2-6.0.2.jar"
+hash-format = "sha512"
+hash = "41c5a7bc259e14cc83885da65068c4c78a4d5322c024743fccceb132b9f4995ab87503e1e1d824bb02d1b8b710d51f0364b883d6a01dfd244a5a559ebe18175f"
+
+[update]
+[update.modrinth]
+mod-id = "9BgYgXE4"
+version = "IeNxEiok"

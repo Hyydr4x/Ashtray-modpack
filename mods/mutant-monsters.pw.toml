@@ -1,0 +1,13 @@
+name = "Mutant Monsters"
+filename = "MutantMonsters-v26.1.3-mc26.1.x-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/derP0ten/versions/cckyqem2/MutantMonsters-v26.1.3-mc26.1.x-Fabric.jar"
+hash-format = "sha512"
+hash = "2fb42c487678bcba616796a73380e74c58397decdf9429b1c89115ac890752fc4aecde7b42eee67385aad92f9969a0ec236bd22dcd8ff3db7b121172364baf83"
+
+[update]
+[update.modrinth]
+mod-id = "derP0ten"
+version = "cckyqem2"

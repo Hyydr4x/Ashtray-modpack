@@ -1,0 +1,13 @@
+name = "Measurements"
+filename = "Measurements-fabric-26.1-4.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "85c37c2ed01e18f09940aab79682e25196dcb56e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7819740
+project-id = 478559

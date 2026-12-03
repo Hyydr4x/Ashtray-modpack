@@ -1,0 +1,13 @@
+name = "General Essentials Pack"
+filename = "GEP 3.3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/I9e7ugdK/versions/w9355FcK/GEP%203.3.0.jar"
+hash-format = "sha512"
+hash = "403d332279fad163503890f5104a5e6e5663bb073908b4dd490c55650b570838755a74d94e53e67c799c932e27874cef58ca2b5b33ea8274b6085c016eca64af"
+
+[update]
+[update.modrinth]
+mod-id = "I9e7ugdK"
+version = "w9355FcK"

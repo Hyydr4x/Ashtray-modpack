@@ -1,0 +1,13 @@
+name = "More Bows and Arrows"
+filename = "more_bows_and_arrows-fabric-26.1.2-5.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/E8mxlh6j/versions/eVBx9wNo/more_bows_and_arrows-fabric-26.1.2-5.0.3.jar"
+hash-format = "sha512"
+hash = "be974bb2836dc96322170356b1f9141e857a64cec5c27f8f9b994e7874703a0dfe889d7675a725ff76baeff88f04b17f4757bbd4d67e55c9e6c7a17937c8ffe3"
+
+[update]
+[update.modrinth]
+mod-id = "E8mxlh6j"
+version = "eVBx9wNo"

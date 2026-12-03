@@ -1,0 +1,13 @@
+name = "Goblin Traders"
+filename = "goblintraders-fabric-26.1.2-1.12.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "43d96c2d021577d3c753c638c9eba6946a094e30"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7943153
+project-id = 363703

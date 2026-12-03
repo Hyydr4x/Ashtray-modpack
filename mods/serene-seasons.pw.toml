@@ -1,0 +1,13 @@
+name = "Serene Seasons"
+filename = "SereneSeasons-fabric-26.1.2-26.1.2.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "29d614c26d2333befb05b6f7dd895a8466872d99"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8351062
+project-id = 291874

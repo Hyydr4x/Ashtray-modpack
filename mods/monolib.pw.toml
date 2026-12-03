@@ -1,0 +1,13 @@
+name = "MonoLib"
+filename = "monolib-fabric-26.1.2-4.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9leXt4A5/versions/Q9prlBe9/monolib-fabric-26.1.2-4.1.2.jar"
+hash-format = "sha512"
+hash = "1622df1a1b534a97a44300841cc2dc5a2441b608944fc69420d7fc468cc002b591e81f14bb53de7ad7d059af0c8fe5bf4d5ede1db03d2159199cdd95097f4b76"
+
+[update]
+[update.modrinth]
+mod-id = "9leXt4A5"
+version = "Q9prlBe9"

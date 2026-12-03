@@ -1,0 +1,13 @@
+name = "MultiRecipe - No More Conflicts!"
+filename = "MultiRecipe-26.1.2-2.1.0-Fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d7f78182cb5debd8018de886930012591eded277"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8100044
+project-id = 939493

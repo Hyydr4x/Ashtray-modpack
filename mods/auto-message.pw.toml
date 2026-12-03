@@ -1,0 +1,13 @@
+name = "AutoMessage"
+filename = "automessage-merged-26.1.2-3.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vtggzSb5/versions/379J9ua7/automessage-merged-26.1.2-3.0.0.jar"
+hash-format = "sha512"
+hash = "d4c3fb4865e7c5d16b7544ce337c350c93d7ed40903a7d301554a34180766472f1e210d5f2ddf02a44a2f1af31f1bacbca3cd55cae84a8e5403cea276877e54b"
+
+[update]
+[update.modrinth]
+mod-id = "vtggzSb5"
+version = "379J9ua7"

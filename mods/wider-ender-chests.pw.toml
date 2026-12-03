@@ -1,0 +1,13 @@
+name = "Wider Ender Chests"
+filename = "wider_ender_chests-fabric-26.1.2-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EDVt0J2I/versions/oPUmzRjH/wider_ender_chests-fabric-26.1.2-1.2.1.jar"
+hash-format = "sha512"
+hash = "3c3120f8f25e038bbddb8a143a19336497b8a1080725218a8a01c6c19aeb162de321ac20c829f7942d88bd03721cb61b464a6d80b06eb559d27f484af78fe05a"
+
+[update]
+[update.modrinth]
+mod-id = "EDVt0J2I"
+version = "oPUmzRjH"

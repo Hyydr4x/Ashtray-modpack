@@ -1,0 +1,13 @@
+name = "StartInv"
+filename = "start_inv-fabric-26.1.2-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8jUIs1kd/versions/HQ9wTr75/start_inv-fabric-26.1.2-1.2.0.jar"
+hash-format = "sha512"
+hash = "5f624a9d48fefd43758882b0e2dcccd2b1c9d8a333796a600d730f2774ac07a46fa00c5adf272c0124037440a3def11626643cb3849586c5b0dead81617b2ab6"
+
+[update]
+[update.modrinth]
+mod-id = "8jUIs1kd"
+version = "HQ9wTr75"

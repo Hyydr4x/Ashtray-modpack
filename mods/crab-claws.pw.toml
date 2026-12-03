@@ -1,0 +1,13 @@
+name = "Crab Claws"
+filename = "crabclaws-fabric-mc26.1.2-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UWxXQFc7/versions/ftwbivNk/crabclaws-fabric-mc26.1.2-1.2.1.jar"
+hash-format = "sha512"
+hash = "d04403eca81c0f221c7a891a8a3bd151a55038309a00c39040e1ed1f0138cccfa94b38e64e828867e4c46b8cab00fe9c3c87756f972f0d07a319b3210ca47408"
+
+[update]
+[update.modrinth]
+mod-id = "UWxXQFc7"
+version = "ftwbivNk"

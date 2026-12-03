@@ -1,0 +1,13 @@
+name = "Adorable Eggs"
+filename = "adorable_eggs-Fabric-26.1.2-1.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/v1NZJevY/versions/YRaGfvtc/adorable_eggs-Fabric-26.1.2-1.0.3.jar"
+hash-format = "sha512"
+hash = "14cc239ec5276c7b595dda30f53d1ee5957b0c704736bb01721a215745456ba8ec2ac828013bf7a17f29da3c76b3be4399543473968cdc4efdfbea0212d5bb08"
+
+[update]
+[update.modrinth]
+mod-id = "v1NZJevY"
+version = "YRaGfvtc"

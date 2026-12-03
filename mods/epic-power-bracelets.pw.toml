@@ -1,0 +1,13 @@
+name = "Epic Power Bracelets"
+filename = "epicpowerbracelets-fabric-mc26.1.2-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FaAx7QQX/versions/LGIq699p/epicpowerbracelets-fabric-mc26.1.2-1.1.1.jar"
+hash-format = "sha512"
+hash = "c58bb4feb74dbddad25c4ce25dcc9b0a9667e2a9c51725a98cc8bd3c98b68fe515a1f467c5a3d9d8dee1362df85f396492e0214ac39d74e9d3692c495f3b6b69"
+
+[update]
+[update.modrinth]
+mod-id = "FaAx7QQX"
+version = "LGIq699p"
