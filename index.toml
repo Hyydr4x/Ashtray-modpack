@@ -159,11 +159,6 @@ hash = "fbd44e779044e7b7738690b59e41abc014e94b415db360cbe41a1f916d0c4a0e"
 metafile = true
 
 [[files]]
-file = "mods/custom-nether-portals.pw.toml"
-hash = "e52e20e00760eb1bbdde844ab90a57d58998e811e23504b2935c9a6ab8f75316"
-metafile = true
-
-[[files]]
 file = "mods/diagonal-fences.pw.toml"
 hash = "b73224ef0d3a0e798949da56a92c1699209346212a4e68c0566aeb48db727368"
 metafile = true
