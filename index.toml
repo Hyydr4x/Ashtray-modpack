@@ -219,6 +219,11 @@ hash = "36893e857898220ff38b7afdd713ab840aaca24d692c552615f3032febc30101"
 metafile = true
 
 [[files]]
+file = "mods/enchantment-descriptions.pw.toml"
+hash = "b318fe80acc802665d766519e114f3d141535967c539ae0bb4c874c115fbf9df"
+metafile = true
+
+[[files]]
 file = "mods/enderpack.pw.toml"
 hash = "ce1c85380d2bca9f80db83f700455cb9817520ac84689c42503e13ff5d2d5c9c"
 metafile = true
@@ -315,6 +320,16 @@ metafile = true
 [[files]]
 file = "mods/improved-village-placement.pw.toml"
 hash = "e4f942190515a453ac4187a75b1b123015908ccfdf6b4455b19871c958c840c2"
+metafile = true
+
+[[files]]
+file = "mods/inventoryhudplus.pw.toml"
+hash = "d667a544c2088e166a71fa430deae8e61bc0d5fa9f36f927cbe7aa9ad477754d"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "124922e3d93489052bd5457653064c248b4f61cd1b9098a04d7dd311357d0a74"
 metafile = true
 
 [[files]]
@@ -570,6 +585,11 @@ hash = "cd050e59159efaa0c153b41747a4931666c982b5cc09db22f36837666928013f"
 metafile = true
 
 [[files]]
+file = "mods/searchables.pw.toml"
+hash = "58ad6557713aee1971660e47d607f2ad64017d80357b1e9a986270de93162bc0"
+metafile = true
+
+[[files]]
 file = "mods/serene-seasons.pw.toml"
 hash = "0a869caa5a039af900a9ff9559ec5b0792b3e1191e2a2138fd94c8affe137786"
 metafile = true
@@ -582,6 +602,11 @@ metafile = true
 [[files]]
 file = "mods/simple-villager-follow.pw.toml"
 hash = "5e876e763958be1057c5e47a799419b61d69871666ece6aa923c0e5de57b0db9"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "a923cc3e5d0e727b649554afbc8fa2390d398ca7aad3598d763c9ea63cf366a4"
 metafile = true
 
 [[files]]
