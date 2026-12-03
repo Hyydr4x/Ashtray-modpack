@@ -9,7 +9,7 @@ Avec ce modpack, **tes mods se mettent à jour tout seuls** à chaque lancement 
 
 ## 2. Ajouter le modpack (une fois)
 1. *Ajouter une instance* → *Importer*.
-2. Colle ce lien : `https://raw.githubusercontent.com/TON-PSEUDO/ashtray-modpack/main/Ashtray-Prism.zip` (ou choisis le fichier `Ashtray-Prism.zip` si on te l'a envoyé), puis *OK*.
+2. Colle ce lien : `https://raw.githubusercontent.com/Hyydr4x/ashtray-modpack/main/Ashtray-Prism.zip` (ou choisis le fichier `Ashtray-Prism.zip` si on te l'a envoyé), puis *OK*.
 3. Double-clique sur l'instance **Ashtray's MC Server**. Au premier lancement, une fenêtre télécharge les mods, ce qui prend quelques minutes.
 
 ### Le mod à télécharger à la main : Custom Nether Portals

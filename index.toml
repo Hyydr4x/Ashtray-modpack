@@ -304,8 +304,8 @@ hash = "0ca53f265b35371d57ea0f643ef3c12c46745d0f86c9f19a674f5315cce2c8a3"
 metafile = true
 
 [[files]]
-file = "mods/iceskates-1.3.1.jar"
-hash = "c2c79bffc1c26f6004ad57f286f3fbabcbdc6c31dc9b44d702feaabb44877686"
+file = "mods/iceskates-1.4.0.jar"
+hash = "8e6fea53e2566adb656a38ff37cd6823610c4c03972c5d7e7245cc51f005e9a7"
 
 [[files]]
 file = "mods/illager-invasion.pw.toml"
@@ -623,6 +623,10 @@ metafile = true
 file = "mods/terrablender-fabric.pw.toml"
 hash = "903cd1efc267162bca62a6241bf5926f1051825e3e305c241cf9dc097489a6c2"
 metafile = true
+
+[[files]]
+file = "mods/terracartplus-1.1.0.jar"
+hash = "88f96faed04f6acdf462e12b5b34e98f339f5440863a8c9e0e9317c81daa3b0a"
 
 [[files]]
 file = "mods/terracarts.pw.toml"
