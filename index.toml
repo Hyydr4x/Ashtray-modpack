@@ -482,6 +482,11 @@ hash = "da9ec3e7d3eb2561b22116b76d1cdce98977bdbccf44498d840d949b207a43b2"
 metafile = true
 
 [[files]]
+file = "mods/modmenu.pw.toml"
+hash = "5589b35ab770daa5deb3d5ee1b1279c2eafe2334ad17e140b51e68f121123047"
+metafile = true
+
+[[files]]
 file = "mods/monolib.pw.toml"
 hash = "71333788b9d6c40a73dfaf0b3389997ce408c11f3feb756ea9f2b1befac9df5a"
 metafile = true

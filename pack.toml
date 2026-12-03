@@ -1,12 +1,12 @@
 name = "Ashtray's MC Server"
 author = "Ashtray's server"
-version = "1.0.5"
+version = "1.0.6"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "02385875f57b7334744eebdf8a9983d1f23571f87c8c316015d819092a8cda8f"
+hash = "7a787932d0c656f950abe9271f5efe7855eefae85f09339781f92f2f0945a724"
 
 [versions]
 fabric = "0.19.5"
