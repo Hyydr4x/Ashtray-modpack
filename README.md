@@ -34,6 +34,20 @@ N'y mets pas une autre version d'un mod qui est déjà dans le modpack.
 - **H** au volant : phares (ils éclairent vraiment la route). **K** : klaxon. Touches modifiables dans Options → Commandes.
 - **Télécommande** (torche de redstone, redstone et pépites de fer) : clic droit sur ta voiture pour l'associer, puis clic droit dans le vide pour qu'elle vienne à toi, même de loin. Accroupi + clic droit : phares. En main, elle indique où est ta voiture.
 - Toutes les voitures, avec leur nom, sont sur la carte et la minicarte **JourneyMap**.
+- **Coffre** : accroupi + clic droit main vide sur la voiture (27 places). Il suit la voiture partout ; si elle est détruite, son contenu tombe par terre.
+- **Tableau de bord** au volant, à droite de la barre d'objets : vitesse en km/h, essence (avec le temps de conduite restant) et état de la voiture.
+
+## Courses (Raceway)
+- `/race list` : les circuits ; `/race solo <circuit>` : contre la montre ; `/race top <circuit>` : les records.
+- Près des circuits, un **tableau des records** flottant affiche le top 10 et le meilleur tour, mis à jour tout seul.
+
+## Courrier
+- En te connectant, un message te rappelle ce qui t'attend : lettres dans ta boîte, colis à côté, envois en route.
 
 ## Les mises à jour
 Il n'y a rien à faire : à chaque lancement, une petite fenêtre vérifie le modpack et télécharge ce qui a changé.
+
+## Trouver un objet (JEI) et le menu créatif
+
+- Dans la barre de recherche de JEI (en bas à droite de l'inventaire), tu peux taper un **nom d'objet ou un nom de mod** : `terracart` montre les voitures et tous les accessoires de Terracart+ (plaque, aileron, télécommande...).
+- En créatif, chaque mod qui n'avait pas d'onglet en a maintenant un à son nom (Terracart+, Courrier, Raceway, FVTM...). Les flèches en haut à droite du menu créatif changent de page.
