@@ -36,12 +36,15 @@ N'y mets pas une autre version d'un mod qui est déjà dans le modpack.
 - Toutes les voitures, avec leur nom, sont sur la carte et la minicarte **JourneyMap**.
 - **Coffre** : accroupi + clic droit main vide sur la voiture (27 places). Il suit la voiture partout ; si elle est détruite, son contenu tombe par terre.
 - **Tableau de bord** au volant, à droite de la barre d'objets : vitesse en km/h, essence (avec le temps de conduite restant) et état de la voiture.
+- **Pompe à essence** (6 fers, 1 redstone, 1 seau) : on la remplit en cliquant dessus avec du charbon, du charbon de bois, des blocs de charbon ou un seau de lave (toute la pile part d'un coup). Clic droit main vide, assis dans ta voiture ou garé à côté : le plein est fait. Elle est partagée, et sa réserve (10 pleins max) est rendue en charbon si on la casse.
+- **Jerrican** (7 fers) : un demi-plein de secours à garder dans le coffre. Il se remplit à la pompe ou à l'établi avec 2 charbons ; clic droit sur la voiture pour le vider. La barre sous l'objet montre ce qu'il reste.
 
 ## Courses (Raceway)
 - `/race list` : les circuits ; `/race solo <circuit>` : contre la montre ; `/race top <circuit>` : les records.
 - Près des circuits, un **tableau des records** flottant affiche le top 10 et le meilleur tour, mis à jour tout seul.
 
 ## Courrier
+- `/courrier annuaire` : la liste des joueurs qui ont une boîte aux lettres (ceux en ligne sont indiqués), sans leur adresse.
 - En te connectant, un message te rappelle ce qui t'attend : lettres dans ta boîte, colis à côté, envois en route.
 
 ## Les mises à jour

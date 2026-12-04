@@ -129,8 +129,8 @@ hash = "0678104b92e7e03b1cc784cfed883b01c4236e525e7ff45e3a24bef647510289"
 metafile = true
 
 [[files]]
-file = "mods/courrier-1.4.0.jar"
-hash = "e45e04a5738e1fa18dc6f162e8af4b70786080544ca734180950baca95655aa6"
+file = "mods/courrier-1.5.0.jar"
+hash = "c116fe2fc764bd591bddc8019cf2f1c0c66c646033a5997a047209ab4fdeaf0b"
 
 [[files]]
 file = "mods/crab-claws.pw.toml"
@@ -658,8 +658,8 @@ hash = "903cd1efc267162bca62a6241bf5926f1051825e3e305c241cf9dc097489a6c2"
 metafile = true
 
 [[files]]
-file = "mods/terracartplus-1.3.0.jar"
-hash = "19a912f827a9624986f095c85fb1cc503b7e860b3f709d91ade6dad1c41c67b8"
+file = "mods/terracartplus-1.4.0.jar"
+hash = "7d7e673791ac8de828acb874880b3f6c16acf0f2a1ddda3a89f44c10c1c92b13"
 
 [[files]]
 file = "mods/terracarts.pw.toml"
