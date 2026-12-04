@@ -658,8 +658,8 @@ hash = "903cd1efc267162bca62a6241bf5926f1051825e3e305c241cf9dc097489a6c2"
 metafile = true
 
 [[files]]
-file = "mods/terracartplus-1.4.0.jar"
-hash = "7d7e673791ac8de828acb874880b3f6c16acf0f2a1ddda3a89f44c10c1c92b13"
+file = "mods/terracartplus-1.5.0.jar"
+hash = "cced780e95980a2d963eaacc2773d547de476892a1deaa75469a823f4ff9bbf1"
 
 [[files]]
 file = "mods/terracarts.pw.toml"

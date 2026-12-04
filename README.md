@@ -35,9 +35,16 @@ N'y mets pas une autre version d'un mod qui est déjà dans le modpack.
 - **Télécommande** (torche de redstone, redstone et pépites de fer) : clic droit sur ta voiture pour l'associer, puis clic droit dans le vide pour qu'elle vienne à toi, même de loin. Accroupi + clic droit : phares. En main, elle indique où est ta voiture.
 - Toutes les voitures, avec leur nom, sont sur la carte et la minicarte **JourneyMap**.
 - **Coffre** : accroupi + clic droit main vide sur la voiture (27 places). Il suit la voiture partout ; si elle est détruite, son contenu tombe par terre.
-- **Tableau de bord** au volant, à droite de la barre d'objets : vitesse en km/h, essence (avec le temps de conduite restant) et état de la voiture.
+- **Tableau de bord** au volant, à droite de la barre d'objets : vitesse en km/h, compteur kilométrique, essence (avec le temps de conduite restant) et état de la voiture.
+- `/voitures` : le classement des voitures qui ont le plus roulé. La télécommande en main affiche aussi les kilomètres de ta voiture.
+- **Radar de vitesse** (5 fers, 1 vitre, 1 redstone) : à poser au bord de la route. Chaque voiture qui passe voit sa vitesse ; au-dessus de la limite, c'est le flash (et une impulsion de redstone, pour une barrière ou une lampe). Clic droit dessus : change la limite (30 à 130 km/h) et montre le record. Pas d'amende, c'est pour rire.
 - **Pompe à essence** (6 fers, 1 redstone, 1 seau) : on la remplit en cliquant dessus avec du charbon, du charbon de bois, des blocs de charbon ou un seau de lave (toute la pile part d'un coup). Clic droit main vide, assis dans ta voiture ou garé à côté : le plein est fait. Elle est partagée, et sa réserve (10 pleins max) est rendue en charbon si on la casse.
 - **Jerrican** (7 fers) : un demi-plein de secours à garder dans le coffre. Il se remplit à la pompe ou à l'établi avec 2 charbons ; clic droit sur la voiture pour le vider. La barre sous l'objet montre ce qu'il reste.
+
+## Discord
+- Le salon **#minecraft** et le chat du jeu sont reliés : ce qui s'écrit d'un côté apparaît de l'autre.
+- Sur Discord : `!joueurs` (qui est en ligne), `!pos` ou `!pos pseudo` (où sont les joueurs, sans coordonnées), `!meteo` (heure et météo du jeu), `!uptime` (état du serveur), `!msg pseudo texte` (un message que seul ce joueur voit dans le jeu), `!aide`.
+- Le salon de la carte montre une **carte en direct** avec la tête des joueurs connectés, mise à jour chaque minute.
 
 ## Courses (Raceway)
 - `/race list` : les circuits ; `/race solo <circuit>` : contre la montre ; `/race top <circuit>` : les records.
