@@ -4,7 +4,7 @@ Avec ce modpack, **tes mods se mettent à jour tout seuls** à chaque lancement 
 
 ## 1. Installer Prism Launcher (une fois)
 1. Télécharge **Prism Launcher** sur <https://prismlauncher.org> (Windows : « Setup ») et installe-le.
-2. Ouvre-le, puis connecte ton **compte Microsoft** (en haut à droite : *Comptes* → *Gérer les comptes* → *Ajouter Microsoft*).
+2. Ouvre-le, puis connecte ton **compte Microsoft** (obligatoire : le serveur vérifie les comptes officiels) (en haut à droite : *Comptes* → *Gérer les comptes* → *Ajouter Microsoft*).
 3. Si Prism propose de télécharger Java, accepte.
 
 ## 2. Ajouter le modpack (une fois)
@@ -29,6 +29,11 @@ Si tu jouais déjà avec un autre launcher, copie tes fichiers dans la nouvelle 
 Mets-les dans le dossier `mods` de l'instance, comme d'habitude. Les mises à jour automatiques les laissent tranquilles.
 Sodium, Iris (shaders), JourneyMap (minimap), JEI et Emotecraft sont déjà dans le modpack : inutile de les ajouter.
 N'y mets pas une autre version d'un mod qui est déjà dans le modpack.
+
+## Les voitures (Terracart+)
+- **H** au volant : phares (ils éclairent vraiment la route). **K** : klaxon. Touches modifiables dans Options → Commandes.
+- **Télécommande** (torche de redstone, redstone et pépites de fer) : clic droit sur ta voiture pour l'associer, puis clic droit dans le vide pour qu'elle vienne à toi, même de loin. Accroupi + clic droit : phares. En main, elle indique où est ta voiture.
+- Toutes les voitures, avec leur nom, sont sur la carte et la minicarte **JourneyMap**.
 
 ## Les mises à jour
 Il n'y a rien à faire : à chaque lancement, une petite fenêtre vérifie le modpack et télécharge ce qui a changé.
