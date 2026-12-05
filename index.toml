@@ -263,11 +263,6 @@ hash = "8a80c54004918232dabfa57b7f48b93a698a80a382b5634a9a0e8345bff260c7"
 metafile = true
 
 [[files]]
-file = "mods/fcl.pw.toml"
-hash = "749bd4718e0da4f2e1ce325f3719f17bf0cabb3daa43282b873f7e09e8664dd3"
-metafile = true
-
-[[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
 metafile = true
@@ -283,18 +278,8 @@ hash = "795c3c288e912f45f628ae59676ab01de30427493aa557d40fa96a7969b521d9"
 metafile = true
 
 [[files]]
-file = "mods/fvtm.pw.toml"
-hash = "b6dc035212c70152c8bb19490d0a6e479805838ccb2120320db1eba43ac44fb7"
-metafile = true
-
-[[files]]
 file = "mods/fzzy-config.pw.toml"
 hash = "4bf67b07b8a2f4f56689900cb85f645fe15130aba819e79d9e9b3ef651a1d2e6"
-metafile = true
-
-[[files]]
-file = "mods/gep.pw.toml"
-hash = "d52fbd254d125073e74dd14d5c60974c6f3417ad3ce272c984add76a100f2f01"
 metafile = true
 
 [[files]]
@@ -550,11 +535,6 @@ hash = "d20369e5848ca31ecbb49bae22e953439173bd4617ca239b23335366b2a6a0e9"
 metafile = true
 
 [[files]]
-file = "mods/plaincars.pw.toml"
-hash = "e8e0ed167e5dc0eed78f4d75f11659ca20465f76c01a0d830e48ed3f465d32fc"
-metafile = true
-
-[[files]]
 file = "mods/player-animation-library.pw.toml"
 hash = "61b6ede716e04723e1cc9805a6cafe04d64d19f34b7fceacc967195b7058ec10"
 metafile = true
@@ -738,6 +718,11 @@ metafile = true
 [[files]]
 file = "mods/wider-ender-chests.pw.toml"
 hash = "9e6615442ba2a46a8eb30ea086bc48073000720ba9b943386757a65a8e6da2c3"
+metafile = true
+
+[[files]]
+file = "mods/worldedit-cui.pw.toml"
+hash = "8026a70df8234dc088e84057508afbc1e4c6cbed99c41c884a42183edc968cc6"
 metafile = true
 
 [[files]]

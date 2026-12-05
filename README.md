@@ -60,4 +60,4 @@ Il n'y a rien à faire : à chaque lancement, une petite fenêtre vérifie le mo
 ## Trouver un objet (JEI) et le menu créatif
 
 - Dans la barre de recherche de JEI (en bas à droite de l'inventaire), tu peux taper un **nom d'objet ou un nom de mod** : `terracart` montre les voitures et tous les accessoires de Terracart+ (plaque, aileron, télécommande...).
-- En créatif, chaque mod qui n'avait pas d'onglet en a maintenant un à son nom (Terracart+, Courrier, Raceway, FVTM...). Les flèches en haut à droite du menu créatif changent de page.
+- En créatif, chaque mod qui n'avait pas d'onglet en a maintenant un à son nom (Terracart+, Courrier, Raceway...). Les flèches en haut à droite du menu créatif changent de page.
