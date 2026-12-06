@@ -34,6 +34,10 @@ file = "mods/animal_armor_trims-fabric-26.1.2-2.3.2.jar"
 hash = "fa18dbbb406cf51970187955bbe2f7113b3aa1a721d363f431b7cb1da133dec6"
 
 [[files]]
+file = "mods/appareilphoto-1.0.0.jar"
+hash = "d17586750ae26719b64304a4b9925959007bf09d23d35fba7eaf1fddf469b0cb"
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "785e74169e884a0535517140796a8448a831abf7f7dfa29cf6326b178c0dcf48"
 metafile = true
@@ -545,8 +549,8 @@ hash = "101da57f5931601efbd1a532fc0bc2becc8cc0d8450421c354cc062ea3bd20a3"
 metafile = true
 
 [[files]]
-file = "mods/projecteurs-1.4.0.jar"
-hash = "3f45e5ce87960b3bc1064b5e87137d6279667a41ff69edca2fbf1eb360e2c797"
+file = "mods/projecteurs-1.5.0.jar"
+hash = "2f7f99451eb03e0e692a409343381885c22d4079e185185040d53060128f4e18"
 
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
