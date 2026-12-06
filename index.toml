@@ -133,8 +133,8 @@ hash = "0678104b92e7e03b1cc784cfed883b01c4236e525e7ff45e3a24bef647510289"
 metafile = true
 
 [[files]]
-file = "mods/courrier-1.6.0.jar"
-hash = "e162c11288152d659cacd638b2dfebeef6e17dbd531de1ee90f58593d6548b7f"
+file = "mods/courrier-1.7.0.jar"
+hash = "fecf6683a996ca4c7805842c1cf118a39dc0a199232cdb58a55ab7c25b43bd29"
 
 [[files]]
 file = "mods/crab-claws.pw.toml"
@@ -549,8 +549,8 @@ hash = "101da57f5931601efbd1a532fc0bc2becc8cc0d8450421c354cc062ea3bd20a3"
 metafile = true
 
 [[files]]
-file = "mods/projecteurs-1.5.0.jar"
-hash = "2f7f99451eb03e0e692a409343381885c22d4079e185185040d53060128f4e18"
+file = "mods/projecteurs-1.6.0.jar"
+hash = "9d662fdb8c621ee26dc50af372c010926c8eacfc68acb18749e8f4e77da81fb9"
 
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
