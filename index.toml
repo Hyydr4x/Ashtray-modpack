@@ -129,8 +129,8 @@ hash = "0678104b92e7e03b1cc784cfed883b01c4236e525e7ff45e3a24bef647510289"
 metafile = true
 
 [[files]]
-file = "mods/courrier-1.5.0.jar"
-hash = "c116fe2fc764bd591bddc8019cf2f1c0c66c646033a5997a047209ab4fdeaf0b"
+file = "mods/courrier-1.6.0.jar"
+hash = "e162c11288152d659cacd638b2dfebeef6e17dbd531de1ee90f58593d6548b7f"
 
 [[files]]
 file = "mods/crab-claws.pw.toml"
@@ -545,8 +545,8 @@ hash = "101da57f5931601efbd1a532fc0bc2becc8cc0d8450421c354cc062ea3bd20a3"
 metafile = true
 
 [[files]]
-file = "mods/projecteurs-1.3.0.jar"
-hash = "a9233e2a952392bfe99dab8ccd7af7f4dc776de01418bc1c9d78c2e5d8b8260b"
+file = "mods/projecteurs-1.4.0.jar"
+hash = "3f45e5ce87960b3bc1064b5e87137d6279667a41ff69edca2fbf1eb360e2c797"
 
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
@@ -638,8 +638,8 @@ hash = "903cd1efc267162bca62a6241bf5926f1051825e3e305c241cf9dc097489a6c2"
 metafile = true
 
 [[files]]
-file = "mods/terracartplus-1.5.0.jar"
-hash = "cced780e95980a2d963eaacc2773d547de476892a1deaa75469a823f4ff9bbf1"
+file = "mods/terracartplus-1.7.0.jar"
+hash = "7422f43636e4010a88f5a1e5ace548cf31aba25cbd9323230efbb5525a309406"
 
 [[files]]
 file = "mods/terracarts.pw.toml"
