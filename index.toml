@@ -34,8 +34,8 @@ file = "mods/animal_armor_trims-fabric-26.1.2-2.3.2.jar"
 hash = "fa18dbbb406cf51970187955bbe2f7113b3aa1a721d363f431b7cb1da133dec6"
 
 [[files]]
-file = "mods/appareilphoto-1.1.0.jar"
-hash = "74293b804ec60cf764c34443b15a7d53195172956c8e12e28fc69f7e9bc02a21"
+file = "mods/appareilphoto-1.2.0.jar"
+hash = "3f41be75dfea8cca7861078e9afc383d4e2d7b35a0afcac9f0a8c86c46ee4492"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
@@ -133,8 +133,8 @@ hash = "0678104b92e7e03b1cc784cfed883b01c4236e525e7ff45e3a24bef647510289"
 metafile = true
 
 [[files]]
-file = "mods/courrier-1.7.0.jar"
-hash = "fecf6683a996ca4c7805842c1cf118a39dc0a199232cdb58a55ab7c25b43bd29"
+file = "mods/courrier-1.8.0.jar"
+hash = "4a743d45ce25e7c79c28790dc638deb89a62c19ec2e8ab941534f8caa9dcb650"
 
 [[files]]
 file = "mods/crab-claws.pw.toml"
@@ -549,8 +549,8 @@ hash = "101da57f5931601efbd1a532fc0bc2becc8cc0d8450421c354cc062ea3bd20a3"
 metafile = true
 
 [[files]]
-file = "mods/projecteurs-1.6.0.jar"
-hash = "9d662fdb8c621ee26dc50af372c010926c8eacfc68acb18749e8f4e77da81fb9"
+file = "mods/projecteurs-1.7.0.jar"
+hash = "759ae4fd8c9465d3a92c24671a4fbb982b0c11354527ab50fb7c0223dc11d8b6"
 
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
@@ -558,8 +558,8 @@ hash = "083c11a502dc9c9bfc7ac5320c698958e529f9ca47d7104f4b5f401c2474ecdd"
 metafile = true
 
 [[files]]
-file = "mods/raceway-2.2.0.jar"
-hash = "64dcc2fa26d859783a77a0ced6d52236c5310f6c9e046abbd38ee1e151f5f7fc"
+file = "mods/raceway-2.4.0.jar"
+hash = "7ce8c6e7868b27ecc5f2bae3bfc8bf473937b845f32d03498cb145ffa7de55b8"
 
 [[files]]
 file = "mods/resourceful-config.pw.toml"
@@ -642,8 +642,8 @@ hash = "903cd1efc267162bca62a6241bf5926f1051825e3e305c241cf9dc097489a6c2"
 metafile = true
 
 [[files]]
-file = "mods/terracartplus-1.7.0.jar"
-hash = "7422f43636e4010a88f5a1e5ace548cf31aba25cbd9323230efbb5525a309406"
+file = "mods/terracartplus-1.10.0.jar"
+hash = "5c6c353776c3a6c2162fccaac469b2d5742188515542db068ea2c63c6ff79ba5"
 
 [[files]]
 file = "mods/terracarts.pw.toml"
