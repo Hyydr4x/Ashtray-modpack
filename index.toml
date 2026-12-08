@@ -133,8 +133,8 @@ hash = "0678104b92e7e03b1cc784cfed883b01c4236e525e7ff45e3a24bef647510289"
 metafile = true
 
 [[files]]
-file = "mods/courrier-1.9.0.jar"
-hash = "d561210dde1af73cae9415e732ce3ac55eaef3e2c8dfcb697793eb06e9bf22f6"
+file = "mods/courrier-1.9.1.jar"
+hash = "fcf1dc161cc4d3b797b360a6e48a6f513bb0dcc35da561824181b7553cea726f"
 
 [[files]]
 file = "mods/crab-claws.pw.toml"
@@ -150,6 +150,10 @@ metafile = true
 file = "mods/creativecore.pw.toml"
 hash = "cab944a3439623906d9f24c12a77aa7209e8f730544179844222e72d9976ea78"
 metafile = true
+
+[[files]]
+file = "mods/creepergambling-1.0.0.jar"
+hash = "99dd13a304ead73ea2dcf573c620c886d3ea0ce01b6f65ef374274e19bd03832"
 
 [[files]]
 file = "mods/cristel-lib.pw.toml"
