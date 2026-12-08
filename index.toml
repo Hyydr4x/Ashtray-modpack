@@ -133,8 +133,8 @@ hash = "0678104b92e7e03b1cc784cfed883b01c4236e525e7ff45e3a24bef647510289"
 metafile = true
 
 [[files]]
-file = "mods/courrier-1.8.0.jar"
-hash = "4a743d45ce25e7c79c28790dc638deb89a62c19ec2e8ab941534f8caa9dcb650"
+file = "mods/courrier-1.9.0.jar"
+hash = "d561210dde1af73cae9415e732ce3ac55eaef3e2c8dfcb697793eb06e9bf22f6"
 
 [[files]]
 file = "mods/crab-claws.pw.toml"
@@ -558,8 +558,8 @@ hash = "083c11a502dc9c9bfc7ac5320c698958e529f9ca47d7104f4b5f401c2474ecdd"
 metafile = true
 
 [[files]]
-file = "mods/raceway-2.5.0.jar"
-hash = "4a1724839540d3537d01c6692efdbe88f02214af5ffa69f77aac506b6b6ed260"
+file = "mods/raceway-2.5.1.jar"
+hash = "a5a1f3eb1fe2e63d55a3d3d56f5a8c01455a2f9662be6971f5d6cb1516198f97"
 
 [[files]]
 file = "mods/resourceful-config.pw.toml"
@@ -694,6 +694,10 @@ metafile = true
 file = "mods/unlocked-typing.pw.toml"
 hash = "b7dc005414a88efe6c530000b289514c161c891d86fe7d0aa98eb506ae5a2e64"
 metafile = true
+
+[[files]]
+file = "mods/vanillaplus-correctifs-1.0.0.jar"
+hash = "403024e035f7df677c39a965358679d838e74424303de8bd0ae34c8373e28a7f"
 
 [[files]]
 file = "mods/visual-workbench.pw.toml"
