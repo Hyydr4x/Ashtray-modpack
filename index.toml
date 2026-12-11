@@ -34,8 +34,8 @@ file = "mods/animal_armor_trims-fabric-26.1.2-2.3.2.jar"
 hash = "fa18dbbb406cf51970187955bbe2f7113b3aa1a721d363f431b7cb1da133dec6"
 
 [[files]]
-file = "mods/appareilphoto-1.3.1.jar"
-hash = "17f14bbb06e92fa7dda3b8a0c5b6a04a340efeb032fb6a063e3620d61b5e97bf"
+file = "mods/appareilphoto-1.4.0.jar"
+hash = "dc327e3a507adea9e313172a5da09b7935d7abb7060cfdd85154f44f1ff5fdc3"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
