@@ -562,8 +562,8 @@ hash = "083c11a502dc9c9bfc7ac5320c698958e529f9ca47d7104f4b5f401c2474ecdd"
 metafile = true
 
 [[files]]
-file = "mods/raceway-2.5.1.jar"
-hash = "a5a1f3eb1fe2e63d55a3d3d56f5a8c01455a2f9662be6971f5d6cb1516198f97"
+file = "mods/raceway-2.6.0.jar"
+hash = "80305ab95f4bb292efe5264b71dc2e8faa4cc4e3e655e71c42f05fc5af730feb"
 
 [[files]]
 file = "mods/resourceful-config.pw.toml"
@@ -646,8 +646,8 @@ hash = "903cd1efc267162bca62a6241bf5926f1051825e3e305c241cf9dc097489a6c2"
 metafile = true
 
 [[files]]
-file = "mods/terracartplus-1.12.0.jar"
-hash = "fe4321636d244c2e79ce399edbaae5d21038f918e44e759146af79c9b4f30637"
+file = "mods/terracartplus-1.13.0.jar"
+hash = "94f530b9e452091f929543a627b4c87988ffed9a8bd048cc8da928a211d9518d"
 
 [[files]]
 file = "mods/terracarts.pw.toml"
