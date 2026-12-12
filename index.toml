@@ -34,8 +34,8 @@ file = "mods/animal_armor_trims-fabric-26.1.2-2.3.2.jar"
 hash = "fa18dbbb406cf51970187955bbe2f7113b3aa1a721d363f431b7cb1da133dec6"
 
 [[files]]
-file = "mods/appareilphoto-1.4.0.jar"
-hash = "dc327e3a507adea9e313172a5da09b7935d7abb7060cfdd85154f44f1ff5fdc3"
+file = "mods/appareilphoto-1.5.0.jar"
+hash = "e35d200526ecac5e714bf20b50b330bc5078f3fb62667fb01338dd645d385e16"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
@@ -646,8 +646,8 @@ hash = "903cd1efc267162bca62a6241bf5926f1051825e3e305c241cf9dc097489a6c2"
 metafile = true
 
 [[files]]
-file = "mods/terracartplus-1.11.0.jar"
-hash = "db92bd08bd8bb6be06a126bb73f79e9a4eed8d54f55f158856b32d028d257135"
+file = "mods/terracartplus-1.12.0.jar"
+hash = "fe4321636d244c2e79ce399edbaae5d21038f918e44e759146af79c9b4f30637"
 
 [[files]]
 file = "mods/terracarts.pw.toml"
